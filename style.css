@@ -56,6 +56,11 @@ main a, .links a { color: var(--accent); text-underline-offset: 0.15em; }
 .timeline { display: grid; grid-template-columns: var(--left) 1fr; gap: 0.55rem var(--gap); margin: 0; }
 .timeline dt { text-align: right; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .timeline dd { margin: 0; }
+.timeline h3 { margin: 0 0 0.15rem; font-size: 1.05rem; line-height: 1.3; }
+.timeline .submeta { margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--ink-2); }
+.timeline ul { margin: 0.35rem 0 0; padding-left: 1.2rem; }
+.timeline li, .activities li { margin-bottom: 0.4rem; }
+.activities { margin-top: 0; padding-left: 1.2rem; }
 
 /* Compétences : intitulé à droite dans la colonne de gauche */
 .skills { border-collapse: collapse; width: 100%; table-layout: fixed; }
@@ -75,7 +80,8 @@ footer a { color: var(--ink-2); }
   h2 .num { margin-top: 0.52rem; }
   section > :not(h2):not(.timeline):not(.skills) { margin-left: 0; }
   .timeline { grid-template-columns: 1fr; gap: 0; }
-  .timeline dt { text-align: left; font-size: 0.9rem; }
+  .timeline dt { margin-top: 0.6rem; text-align: left; font-size: 0.9rem; }
+  .timeline dt:first-child { margin-top: 0; }
   .timeline dd { margin-bottom: 0.7rem; }
   .skills, .skills tbody, .skills tr { display: block; }
   .skills th, .skills td { display: block; width: auto; text-align: left; padding: 0; }
@@ -93,7 +99,7 @@ footer a { color: var(--ink-2); }
   section { padding-top: 0.4rem; }
   .masthead, main { padding: 0; }
   h2 { break-after: avoid; }
-  .project, .timeline, .skills tr { break-inside: avoid; }
+  .project, .timeline > dt, .timeline > dd, .skills tr, .activities li { break-inside: avoid; }
   a { color: var(--ink) !important; text-decoration: none; }
   #contact a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; color: var(--ink-2); }
 }

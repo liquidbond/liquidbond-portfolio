@@ -20,7 +20,7 @@ Si vous préférez une adresse secondaire (`https://VOTRE-COMPTE.github.io/portf
 | `style.css` | la mise en page, façon CV LaTeX (moderncv) : fond blanc, une couleur d'accent bleu marine, dates et intitulés dans une colonne de gauche, une seule colonne sur téléphone, version imprimable sur une feuille ; vous n'avez pas besoin d'y toucher |
 | `fonts/` | la police Computer Modern Unicode Sans (CMU Sans Serif), licence SIL Open Font License (`fonts/OFL-CMU.txt`) ; à garder avec le site |
 | `projets/score-defaut.html` | une fiche de projet sur le gabarit du cours ; copiez-la pour chaque projet |
-| `cv/cv.pdf` | un CV d'exemple « CV à venir », à remplacer par le vôtre sous le même nom (voir `cv/README.md`) |
+| `cv/cv.pdf` | votre CV original ; la page d'accueil contient également une version imprimable et ne pointe pas vers ce PDF (voir `cv/README.md`) |
 
 ## Ce qui fait la différence pour un recruteur
 
